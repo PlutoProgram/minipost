@@ -1,5 +1,6 @@
 import Button from "@/components/Button";
 import { ScrollView, StyleSheet, Text, TextInput, View } from "react-native";
+import * as ImagePicker from "expo-image-picker";
 
 export default function Index() {
   return (
